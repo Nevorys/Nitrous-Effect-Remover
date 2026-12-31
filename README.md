@@ -1,6 +1,10 @@
+<p align="center">
+  <img src="banner.png" alt="Nitrous Effect Remover" width="100%">
+</p>
+
 # Nitrous Effect Remover
 
-Removes the full-screen visual effect that appears while nitrous is active, while keeping the nitrous boost fully functional. It works with whatever key or button is bound to nitrous.
+<h2>Removes the full-screen visual effect that appears while nitrous is active, while keeping the nitrous boost fully functional. It works with whatever key or button is bound to nitrous.</h2>
 
 ## Install
 
