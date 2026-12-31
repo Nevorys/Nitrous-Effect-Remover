@@ -17,8 +17,6 @@
 
 3. Start the game and activate nitrous in a vehicle.
 
-No other files or configuration are needed.
-
 ## Requirements
 
 - Tested on VISE 1.2.0.
