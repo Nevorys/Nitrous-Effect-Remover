@@ -8,7 +8,7 @@ Removes the full-screen visual effect that appears while nitrous is active, whil
 2. Copy `Nitrous-Effect-Remover.asi` into the plugins folder of VISE:
 
    ```text
-   D:\Games\TEQUILA\plugins\Nitrous-Effect-Remover.asi
+   <GamePort>\plugins\Nitrous-Effect-Remover.asi
    ```
 
 3. Start the game and activate nitrous in a vehicle.
