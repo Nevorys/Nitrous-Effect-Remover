@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="Nitrous Effect Remover" width="100%">
+  <img src="https://raw.githubusercontent.com/Nevorys/Nitrous-Effect-Remover/assets/banner.webp" alt="Nitrous Effect Remover" width="100%">
 </p>
 
 # Nitrous Effect Remover
